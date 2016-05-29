@@ -1,1 +1,1 @@
-Welcome to the SharpBrain wiki!
+Create and Edit Neural Network with ease, write complex networks and use your favorite language (even you can use C) to train and interact with neural network you have created.
